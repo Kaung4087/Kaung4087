@@ -11,4 +11,4 @@ I'm a 3rd-year **Software Engineering** student at **Edinburgh Napier University
 
 ### Connect
 * **Email:** peterkhant234@gmail.com
-* **LinkedIn:** [https://www.linkedin.com/in/kaungkhant-zaw-0a0299258/]
+* **LinkedIn:** [Kaung Khant Zaw](https://www.linkedin.com/in/kaungkhant-zaw-0a0299258/)
