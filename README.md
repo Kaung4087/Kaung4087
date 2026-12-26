@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Kaung Khant Zaw
 
-<!--
-**Kaung4087/Kaung4087** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year **Software Engineering** student at **Edinburgh Napier University** based in Chiang Mai, Thailand. I'm currently looking for a **remote software engineering internship or trainee role** where I can contribute to real-world backend, testing, and DevOps workflows.
 
-Here are some ideas to get you started:
+### Tech Stack
+* **Languages:** Java, Python, SQL, HTML/CSS, JavaScript
+* **Tools & DevOps:** Maven, JUnit 5, MySQL, Docker, Git/GitHub, GitHub Actions (CI/CD), IntelliJ IDEA, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Work
+* **SET09803 DevOps Group Project (`G5-DevOps`)** — Collaborated in a 6-person team as Developer 1 to build Java & MySQL world population reports with JUnit 5 testing, Docker containerization, and GitHub Actions CI/CD pipelines achieving **92% code coverage**.
+
+### Connect
+* **Email:** peterkhant234@gmail.com
+* **LinkedIn:** [https://www.linkedin.com/in/kaungkhant-zaw-0a0299258/]
